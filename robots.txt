@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://syedsuhan921-netizen.github.io/VIBGYOR-/sitemap.xml

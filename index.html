@@ -2,97 +2,122 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>VIBGYOR Technologies</title>
-    <!-- SEO Meta Description -->
-    <meta name="description" content="Explore AI, coding, gadgets, science and the technology shaping tomorrow with VIBGYOR Technologies.">
+    <meta name="description" content="VIBGYOR Technologies explains artificial intelligence, programming, gadgets and science in plain language, with a few mini games for breaks.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0B0C10">
+    <link rel="canonical" href="https://syedsuhan921-netizen.github.io/VIBGYOR-/">
 
-<!-- Open Graph Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="VIBGYOR Technologies">
     <meta property="og:title" content="VIBGYOR Technologies">
-    <meta property="og:description" content="Explore AI, coding, gadgets, science and the technology shaping tomorrow.">
-    <meta property="og:image" content="https://syedsuhan921-netizen.github.io/VIBGYOR-/Screenshot_2026_0726_204909.jpg">
+    <meta property="og:description" content="Artificial intelligence, programming, gadgets and science in plain language.">
     <meta property="og:url" content="https://syedsuhan921-netizen.github.io/VIBGYOR-/">
+    <meta property="og:image" content="https://syedsuhan921-netizen.github.io/VIBGYOR-/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Your Custom Logo Favicon -->
-    <link rel="icon" type="image/jpeg" href="Screenshot_2026_0726_204909.jpg">
-    <link rel="apple-touch-icon" href="Screenshot_2026_0726_204909.jpg">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+
+    <script>
+        /* Apply a saved theme before first paint so the page does not flash. */
+        (function () {
+            try {
+                var t = localStorage.getItem('vibgyor-theme');
+                if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .ai-model-card { min-height: 150px; display:flex; flex-direction:column; justify-content:space-between; }
-        .ai-model-card .card-hint { display:block; margin-top:14px; color:#00e5ff; font-size:12px; font-weight:bold; }
-        .ai-detail-page { max-width:1100px; }
-        .ai-detail-hero { padding:28px; border:1px solid rgba(0,229,255,.25); border-radius:20px; background:linear-gradient(135deg,rgba(0,229,255,.12),rgba(255,255,255,.03)); margin-bottom:18px; }
-        .ai-detail-hero h1 { font-size:clamp(2rem,5vw,3rem); margin:8px 0; }
-        .ai-detail-hero p, .ai-detail-section p, .ai-detail-section li { color:#b0c4de; line-height:1.7; }
-        body.light-mode .ai-detail-hero p, body.light-mode .ai-detail-section p, body.light-mode .ai-detail-section li { color:#334155; }
-        .ai-detail-kicker { color:#00e5ff !important; font-size:12px; font-weight:bold; letter-spacing:2px; text-transform:uppercase; }
-        .ai-detail-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:15px; margin:18px 0; }
-        .ai-detail-section { padding:22px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:16px; }
-        body.light-mode .ai-detail-section { background:rgba(255,255,255,.72); border-color:rgba(0,0,0,.1); }
-        .ai-detail-section h2 { font-size:1.15rem; margin-bottom:10px; }
-        .ai-detail-section ul { padding-left:20px; }
-        .ai-detail-section li + li { margin-top:7px; }
-        .ai-performance-note { font-size:.86rem; opacity:.9; margin-top:14px; }
-        .ai-detail-back { margin-bottom:16px; }
-        .ai-open-card { cursor:pointer; }
-        .ai-open-card:focus-visible { outline:3px solid #00e5ff; outline-offset:3px; }
-    </style>
 </head>
 <body>
-    <div id="website" class="page-view">
-        <header>
-            <div class="brand"><img src="Screenshot_2026_0726_204909.jpg" alt="VIBGYOR logo" class="nav-logo"><span>VIBGYOR Technologies</span></div>
-            <button class="settings-icon-btn" onclick="showPage('settingsPage')" aria-label="Open settings">⚙️</button>
-        </header>
-        <nav><a href="#home">Home</a><a href="#news">Tech News</a><a href="#" onclick="showPage('settingsPage')">Settings</a></nav>
-        <main>
-            <section class="hero" id="home"><p class="small-title">WELCOME TO</p><h1>VIBGYOR <span>Technologies</span></h1><p class="hero-desc">Explore AI, coding, gadgets, science and the technology shaping tomorrow.</p><button class="explore" onclick="showMessage()">Explore Now →</button></section>
-            <section class="categories">
-                <div class="category" onclick="showPage('aiPage')"><div class="emoji">🤖</div><h3>AI</h3><p>Artificial Intelligence</p></div>
-                <div class="category" onclick="showPage('programmingPage')"><div class="emoji">💻</div><h3>Programming</h3><p>Coding & Development</p></div>
-                <div class="category" onclick="showPage('gadgetsPage')"><div class="emoji">📱</div><h3>Gadgets</h3><p>Phones & Devices</p></div>
-                <div class="category" onclick="showPage('sciencePage')"><div class="emoji">🔬</div><h3>Science</h3><p>Future Innovation</p></div>
-                <div class="category" onclick="showPage('gamesPage')"><div class="emoji">🎮</div><h3>Games</h3><p>Mini Fun Time</p></div>
-            </section>
-            <section class="section-card" id="news"><p class="label">LATEST</p><h2>Technology News</h2><div class="news-card"><div class="news-icon">🚀</div><div><h3>VIBGYOR Tech News</h3><p style="font-size:.85rem;color:#a0a5b5;margin:4px 0">AI breakthroughs and updates.</p><small class="badge">Coming Soon</small></div></div></section>
-        </main>
-        <footer><h3>VIBGYOR Technologies</h3><p>Innovating Today • Building Tomorrow</p><div class="social-links"><a class="social-link" href="https://www.instagram.com/the__suhan__official__/" target="_blank" rel="noopener">📸 Instagram</a><a class="social-link" href="https://github.com/syedsuhan921-netizen" target="_blank" rel="noopener">💻 GitHub</a></div><p class="copyright" style="margin-top:15px;font-size:11px">© 2026 VIBGYOR Technologies</p></footer>
-    </div>
+    <a class="skip-link" href="#main" id="skip-link">Skip to content</a>
+    <div class="spectrum" aria-hidden="true"></div>
 
-    <div id="aiPage" class="page-view" style="display:none">
-        <div class="settings-header"><h2>🤖 Artificial Intelligence</h2><button class="back-btn" onclick="showPage('website')">← Back</button></div>
-        <p style="color:#b0c4de;margin-bottom:20px">Choose an AI assistant to explore its model families, strengths, and typical performance:</p>
-        <div class="full-page-grid">
-            <div class="full-sub-card ai-model-card ai-open-card" role="button" tabindex="0" onclick="openAiDetails('gemini')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAiDetails('gemini')}"><div><h4>✦ Gemini</h4><p>Google's multimodal AI for research, writing, reasoning, and coding.</p></div><span class="card-hint">Explore Gemini →</span></div>
-            <div class="full-sub-card ai-model-card ai-open-card" role="button" tabindex="0" onclick="openAiDetails('chatgpt')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAiDetails('chatgpt')}"><div><h4>💬 ChatGPT</h4><p>OpenAI's conversational assistant for creative and analytical work.</p></div><span class="card-hint">Explore ChatGPT →</span></div>
-            <div class="full-sub-card ai-model-card ai-open-card" role="button" tabindex="0" onclick="openAiDetails('copilot')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAiDetails('copilot')}"><div><h4>💻 GitHub Copilot</h4><p>An AI coding assistant that helps developers plan, write, and understand code.</p></div><span class="card-hint">Explore Copilot →</span></div>
-            <div class="full-sub-card"><h4>🧠 Claude</h4><p>Anthropic assistant known for careful writing and long-context analysis.</p></div>
-            <div class="full-sub-card"><h4>🐋 DeepSeek</h4><p>AI model family with capable reasoning and coding options.</p></div>
+    <header class="site-header">
+        <div class="wrap header-row">
+            <a class="brand" href="#/" aria-label="VIBGYOR Technologies, home">
+                <img src="assets/logo-mark.png" width="40" height="40" alt="">
+                <span class="brand-name">VIBGYOR <span class="brand-sub">Technologies</span></span>
+            </a>
+            <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme">
+                <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            </button>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <a href="#/" data-nav="home">Home</a>
+                <a href="#/ai" data-nav="ai">AI</a>
+                <a href="#/programming" data-nav="programming">Programming</a>
+                <a href="#/gadgets" data-nav="gadgets">Gadgets</a>
+                <a href="#/science" data-nav="science">Science</a>
+                <a href="#/games" data-nav="games">Games</a>
+                <a href="#/about" data-nav="about">About</a>
+            </nav>
         </div>
-    </div>
+    </header>
 
-    <div id="aiDetailPage" class="page-view ai-detail-page" style="display:none" aria-live="polite">
-        <button class="back-btn ai-detail-back" onclick="showPage('aiPage')">← Back to AI models</button>
-        <div id="aiDetailContent"></div>
-    </div>
+    <main id="main" tabindex="-1">
+        <section class="view" id="view-home">
+            <div class="hero">
+                <div class="wrap hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Innovate. Build. Inspire.</p>
+                        <h1 class="view-title" tabindex="-1">VIBGYOR Technologies</h1>
+                        <p class="lead">Explore AI, coding, gadgets, science and the technology shaping tomorrow.</p>
+                        <div class="actions">
+                            <button class="btn btn-primary" type="button" data-scroll="topics">Explore topics</button>
+                            <a class="btn" href="#/games">Play a game</a>
+                        </div>
+                    </div>
+                    <img class="hero-mark" src="assets/logo-mark.png" width="320" height="320" alt="VIBGYOR logo, a V made of rainbow-coloured blades">
+                </div>
+            </div>
+            <section class="section" id="topics" aria-labelledby="topics-title">
+                <div class="wrap">
+                    <h2 id="topics-title" class="section-title">Topics</h2>
+                    <div class="card-grid grid-4">
+                        <a class="card card-link" href="#/ai"><svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg><h3>Artificial Intelligence</h3><p>What today's AI assistants are, and what each one is good at.</p></a>
+                        <a class="card card-link" href="#/programming"><svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><h3>Programming</h3><p>Languages to start with, and a first project for each.</p></a>
+                        <a class="card card-link" href="#/gadgets"><svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><h3>Gadgets</h3><p>Phone makers at a glance, and what to check before you buy.</p></a>
+                        <a class="card card-link" href="#/science"><svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 14h9"/></svg><h3>Science</h3><p>Space, energy, robotics and living things.</p></a>
+                    </div>
+                    <a class="card card-link feature" href="#/games"><svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="15.5" cy="11.5" r=".8"/><circle cx="18" cy="13.5" r=".8"/></svg><div><h3>Mini games</h3><p>Seven quick games for a break: Snake, Dragon Jump, Gobang, Tic-Tac-Toe, Memory Match, Guess Number and a tech quiz.</p></div></a>
+                </div>
+            </section>
+            <section class="section band" aria-labelledby="about-teaser-title"><div class="wrap band-row"><div><h2 id="about-teaser-title" class="section-title">Who is behind it</h2><p class="muted">VIBGYOR Technologies was started by Syed Suhan, who is learning to build technology and writing down what he learns along the way.</p></div><a class="btn" href="#/about">About VIBGYOR</a></div></section>
+        </section>
 
-    <div id="programmingPage" class="page-view" style="display:none"><div class="settings-header"><h2>💻 Programming Languages</h2><button class="back-btn" onclick="showPage('website')">← Back</button></div><p style="color:#b0c4de;margin-bottom:20px">Select a technology to learn more:</p><div class="full-page-grid"><div class="full-sub-card"><h4>🌐 HTML & CSS</h4><p>Core building blocks for structuring and styling web pages.</p></div><div class="full-sub-card"><h4>⚡ JavaScript</h4><p>Brings interactivity and logic to web browsers.</p></div><div class="full-sub-card"><h4>🐍 Python</h4><p>Beginner-friendly language used in AI and automation.</p></div><div class="full-sub-card"><h4>⚔️ C++</h4><p>High-performance coding for games and software.</p></div></div></div>
-    <div id="gadgetsPage" class="page-view" style="display:none"><div class="settings-header"><h2>📱 Mobile Companies & Gadgets</h2><button class="back-btn" onclick="showPage('website')">← Back</button></div><div class="full-page-grid"><div class="full-sub-card"><h4>📱 Samsung</h4><p>Galaxy smartphones, foldables, and displays.</p></div><div class="full-sub-card"><h4>🍎 Apple</h4><p>iPhone lineup powered by Apple silicon.</p></div><div class="full-sub-card"><h4>🔷 Google Pixel</h4><p>Android phones and computational photography.</p></div><div class="full-sub-card"><h4>⚡ OnePlus</h4><p>Flagship phones and high-performance devices.</p></div><div class="full-sub-card"><h4>🧧 Xiaomi & Redmi</h4><p>Feature-packed devices at varied price points.</p></div><div class="full-sub-card"><h4>🔵 Oppo & Vivo</h4><p>Smartphones with camera and charging innovations.</p></div></div></div>
-    <div id="sciencePage" class="page-view" style="display:none"><div class="settings-header"><h2>🔬 Science & Innovation</h2><button class="back-btn" onclick="showPage('website')">← Back</button></div><div class="settings-card"><h3>Future Innovations</h3><p style="font-size:13px;color:#8b96aa;margin-top:5px">Discover scientific breakthroughs and space exploration.</p></div></div>
+        <section class="view" id="view-ai" hidden><div class="wrap"><header class="page-head"><p class="eyebrow">Topics</p><h1 class="view-title" tabindex="-1">Artificial Intelligence</h1><p class="lead">Pick an assistant to see what it does, what people use it for, and where to find the official site.</p></header><div class="card-grid grid-3"><a class="card card-link" href="#/ai/gemini"><p class="card-kicker">Google</p><h3>Gemini</h3><p>Multimodal AI for research, writing, reasoning and coding.</p><span class="card-more">Read more</span></a><a class="card card-link" href="#/ai/chatgpt"><p class="card-kicker">OpenAI</p><h3>ChatGPT</h3><p>A conversational assistant for creative and analytical work.</p><span class="card-more">Read more</span></a><a class="card card-link" href="#/ai/copilot"><p class="card-kicker">GitHub</p><h3>GitHub Copilot</h3><p>A coding assistant that helps developers plan, write and understand code.</p><span class="card-more">Read more</span></a><a class="card card-link" href="#/ai/claude"><p class="card-kicker">Anthropic</p><h3>Claude</h3><p>An assistant known for careful writing and long-document analysis.</p><span class="card-more">Read more</span></a><a class="card card-link" href="#/ai/deepseek"><p class="card-kicker">DeepSeek</p><h3>DeepSeek</h3><p>A model family with reasoning and coding options.</p><span class="card-more">Read more</span></a></div><p class="note">AI tools change quickly. Check each provider's own site for current features and pricing.</p></div></section>
 
-    <div id="gamesPage" class="page-view" style="display:none"><div class="settings-header"><h2>🎮 VIBGYOR Games</h2><button class="back-btn" onclick="showPage('website')">← Back</button></div><p class="games-intro">When you're bored, try one of these quick mini games.</p><div class="game-grid">
-        <div class="game-card"><span class="game-emoji">🐍</span><h3>Snake Game</h3><p>Eat food and avoid crashing.</p><button class="game-launch-btn" data-game="snake">Play Now</button></div>
-        <div class="game-card"><span class="game-emoji">🐉</span><h3>Dragon Jump</h3><p>Jump over obstacles and survive.</p><button class="game-launch-btn" data-game="dragon">Play Now</button></div>
-        <div class="game-card"><span class="game-emoji">⚫</span><h3>Gobang</h3><p>Classic five-in-a-row challenge.</p><button class="game-launch-btn" data-game="gobang">Play Now</button></div>
-        <div class="game-card"><span class="game-emoji">⭕</span><h3>Tic-Tac-Toe</h3><p>Play a quick match to three in a row.</p><button class="game-launch-btn" data-game="tictactoe">Play Now</button></div>
-        <div class="game-card"><span class="game-emoji">🧠</span><h3>Memory Match</h3><p>Find all matching cards.</p><button class="game-launch-btn" data-game="memory">Play Now</button></div>
-        <div class="game-card"><span class="game-emoji">🎯</span><h3>Guess Number</h3><p>Guess the hidden number before your turns end.</p><button class="game-launch-btn" data-game="guess">Play Now</button></div>
-        <div class="game-card"><span class="game-emoji">❓</span><h3>Quick Quiz</h3><p>Answer a few fun tech questions.</p><button class="game-launch-btn" data-game="quiz">Play Now</button></div>
-    </div></div>
-    <div id="gameModal" class="game-modal" aria-live="polite"><div class="game-modal-content"><button class="modal-close" type="button" onclick="closeGameModal()">✖</button><div id="gameModalBody"></div></div></div>
+        <section class="view" id="view-ai-detail" hidden><div class="wrap"><a class="back-link" href="#/ai">&larr; All AI assistants</a><div id="ai-detail"></div></div></section>
 
-    <div id="settingsPage" class="page-view" style="display:none"><div class="settings-header"><h2>⚙️ Settings</h2><button class="back-btn" onclick="showPage('website')">← Back</button></div><div class="section-card"><p class="label">APPEARANCE</p><h2>Theme Mode</h2><div style="margin-top:10px;display:flex;align-items:center;justify-content:space-between"><span style="color:#a0a5b5;font-size:.9rem">Switch Dark / Light Mode</span><button onclick="toggleTheme()" style="padding:8px 16px;background:#00bcd4;border:0;border-radius:6px;color:#fff;cursor:pointer;font-weight:bold">Toggle Theme</button></div></div><div class="section-card"><p class="label">ABOUT</p><h2>👨‍💻 About the Creator</h2><p style="margin-top:10px;color:#a0a5b5">Syed Suhan, a 17-year-old founder and student at Sri Chaitanya College, is the creator of VIBGYOR Technologies. Driven by curiosity, he enjoys exploring how programming works and growing plants. His ambition is to transform VIBGYOR Technologies into a globally recognized technology company.</p><p style="margin-top:10px"><a href="https://instagram.com/the__suhan__official__" style="color:#00bcd4">Instagram</a> • <a href="https://instagram.com/vibgyor_tech_" style="color:#00bcd4">VIBGYOR Tech</a></p></div></div>
+        <section class="view" id="view-programming" hidden><div class="wrap"><header class="page-head"><p class="eyebrow">Topics</p><h1 class="view-title" tabindex="-1">Programming</h1><p class="lead">Four languages worth knowing, each with a small first project to try.</p></header><div class="card-grid grid-2"><article class="card"><h3>HTML &amp; CSS</h3><p>The building blocks of every web page.</p><p class="card-detail"><strong>First project:</strong> a one-page profile.</p><a class="ext-link" href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener noreferrer">Learn on MDN &#8599;</a></article><article class="card"><h3>JavaScript</h3><p>A language that makes web pages respond to clicks and typing.</p><p class="card-detail"><strong>First project:</strong> a to-do list.</p><a class="ext-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">JavaScript on MDN &#8599;</a></article><article class="card"><h3>Python</h3><p>Used for automation, data work and AI.</p><p class="card-detail"><strong>First project:</strong> a file-renaming script.</p><a class="ext-link" href="https://www.python.org/about/gettingstarted/" target="_blank" rel="noopener noreferrer">Getting started with Python &#8599;</a></article><article class="card"><h3>C++</h3><p>A fast language used for games and systems.</p><p class="card-detail"><strong>First project:</strong> a command-line calculator.</p><a class="ext-link" href="https://isocpp.org/get-started" target="_blank" rel="noopener noreferrer">Get started with C++ &#8599;</a></article></div></div></section>
+
+        <section class="view" id="view-gadgets" hidden><div class="wrap"><header class="page-head"><p class="eyebrow">Topics</p><h1 class="view-title" tabindex="-1">Gadgets</h1><p class="lead">The main smartphone makers, in brief.</p></header><div class="card-grid grid-3"><article class="card"><h3>Samsung</h3><p>Galaxy smartphones and foldables.</p><a class="ext-link" href="https://www.samsung.com/">samsung.com &#8599;</a></article><article class="card"><h3>Apple</h3><p>iPhone lineup built on Apple's chips.</p><a class="ext-link" href="https://www.apple.com/iphone/">apple.com/iphone &#8599;</a></article><article class="card"><h3>Google Pixel</h3><p>Android phones known for computational photography.</p><a class="ext-link" href="https://store.google.com/">store.google.com &#8599;</a></article><article class="card"><h3>OnePlus</h3><p>Flagship and high-performance devices.</p><a class="ext-link" href="https://www.oneplus.com/">oneplus.com &#8599;</a></article><article class="card"><h3>Xiaomi &amp; Redmi</h3><p>Feature-packed devices across many price points.</p><a class="ext-link" href="https://www.mi.com/">mi.com &#8599;</a></article><article class="card"><h3>Oppo &amp; Vivo</h3><p>Smartphones with a focus on cameras and charging.</p><span class="ext-links"><a class="ext-link" href="https://www.oppo.com/">oppo.com &#8599;</a><a class="ext-link" href="https://www.vivo.com/">vivo.com &#8599;</a></span></article></div><section class="prose-block"><h2 class="section-title">Before you buy a phone</h2><ul class="check-list"><li><strong>Battery and charging.</strong> Use real-world battery tests.</li><li><strong>Software updates.</strong> Check promised update years.</li><li><strong>Display.</strong> Check brightness and refresh rate.</li><li><strong>Camera.</strong> Compare sample photos in low light.</li><li><strong>Storage.</strong> Choose enough from the start.</li></ul></section></div></section>
+
+        <section class="view" id="view-science" hidden><div class="wrap"><header class="page-head"><p class="eyebrow">Topics</p><h1 class="view-title" tabindex="-1">Science</h1><p class="lead">Scientific breakthroughs and space exploration, one area at a time.</p></header><div class="card-grid grid-2"><article class="card"><h3>Space exploration</h3><p>Satellites, telescopes and missions to the Moon and Mars.</p></article><article class="card"><h3>Energy</h3><p>Solar, wind and battery storage are changing electricity.</p></article><article class="card"><h3>Robotics</h3><p>Machines that sense their surroundings and act on them.</p></article><article class="card"><h3>Plants and biology</h3><p>How plants grow, use light and respond to their environment.</p></article></div><section class="prose-block"><h2 class="section-title">Further reading</h2><ul class="plain-list"><li><a class="ext-link" href="https://www.isro.gov.in/">ISRO &#8599;</a></li><li><a class="ext-link" href="https://www.nasa.gov/">NASA &#8599;</a></li></ul></section></div></section>
+
+        <section class="view" id="view-games" hidden><div class="wrap"><header class="page-head"><p class="eyebrow">Take a break</p><h1 class="view-title" tabindex="-1">Games</h1><p class="lead">Quick games that run right in your browser.</p></header><div class="card-grid grid-3"><article class="card game-card"><p class="card-kicker">Arcade · 1 player</p><h3>Snake</h3><p>Eat food and avoid your own tail.</p><button class="btn btn-primary" type="button" data-game="snake">Play Snake</button></article><article class="card game-card"><p class="card-kicker">Arcade · 1 player</p><h3>Dragon Jump</h3><p>Jump over obstacles.</p><button class="btn btn-primary" type="button" data-game="dragon">Play Dragon Jump</button></article><article class="card game-card"><p class="card-kicker">Board · 2 players</p><h3>Gobang</h3><p>Connect five in a row.</p><button class="btn btn-primary" type="button" data-game="gobang">Play Gobang</button></article><article class="card game-card"><p class="card-kicker">Board · 2 players</p><h3>Tic-Tac-Toe</h3><p>Three in a row wins.</p><button class="btn btn-primary" type="button" data-game="tictactoe">Play Tic-Tac-Toe</button></article><article class="card game-card"><p class="card-kicker">Puzzle · 1 player</p><h3>Memory Match</h3><p>Find all the matching pairs.</p><button class="btn btn-primary" type="button" data-game="memory">Play Memory Match</button></article><article class="card game-card"><p class="card-kicker">Logic · 1 player</p><h3>Guess Number</h3><p>Find the hidden number from 1 to 20.</p><button class="btn btn-primary" type="button" data-game="guess">Play Guess Number</button></article><article class="card game-card"><p class="card-kicker">Trivia · 1 player</p><h3>Quick Quiz</h3><p>Five random technology questions.</p><button class="btn btn-primary" type="button" data-game="quiz">Play Quick Quiz</button></article></div></div></section>
+
+        <section class="view" id="view-about" hidden><div class="wrap"><header class="page-head"><p class="eyebrow">About</p><h1 class="view-title" tabindex="-1">About VIBGYOR Technologies</h1><p class="lead">Innovate. Build. Inspire.</p></header><div class="about-grid"><div class="prose"><p>VIBGYOR Technologies explains artificial intelligence, programming, gadgets and science in plain language, and includes small games for breaks.</p><p>The name represents violet, indigo, blue, green, yellow, orange and red.</p><h2>The founder</h2><p>Syed Suhan started VIBGYOR Technologies. He is a student who enjoys programming and growing plants.</p></div><aside class="card contact-card"><h2>Contact</h2><ul class="plain-list"><li><span class="label">Email</span><a href="mailto:syedsuhan921@gmail.com">syedsuhan921@gmail.com</a></li><li><span class="label">Instagram</span><a href="https://www.instagram.com/vibgyor_tech_/">@vibgyor_tech_</a></li><li><span class="label">GitHub</span><a href="https://github.com/syedsuhan921-netizen">syedsuhan921-netizen</a></li></ul></aside></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="spectrum" aria-hidden="true"></div><div class="wrap footer-row"><div><p class="footer-brand">VIBGYOR Technologies</p><p class="muted">Innovate. Build. Inspire.</p></div><nav class="footer-links" aria-label="Footer"><a href="#/about">About</a><a href="#/games">Games</a><a href="https://www.instagram.com/vibgyor_tech_/">Instagram</a><a href="https://github.com/syedsuhan921-netizen">GitHub</a></nav></div><div class="wrap footer-base"><p>&copy; 2026 VIBGYOR Technologies. All rights reserved.</p><p>Version 0.0.0.3</p></div></footer>
+
+    <dialog id="game-dialog" aria-labelledby="game-title"><div class="dialog-inner"><div class="dialog-head"><h2 id="game-title"></h2><button class="icon-btn" id="game-close" type="button" aria-label="Close game"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p class="game-status" id="game-status" aria-live="polite"></p><div id="game-body"></div></div></dialog>
+
+    <script src="dom.js"></script>
     <script src="ai-details.js"></script>
+    <script src="games.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
